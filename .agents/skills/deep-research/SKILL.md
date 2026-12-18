@@ -18,7 +18,7 @@ Use WonderScholar to design the investigation before running searches. Treat its
 
 Execute the chain in this order:
 
-1. **Frame with `$wonder-scholar`.** Convert the request into a Bounded Research Frame before the expensive search pass. If the user supplied a research framework, use it as WonderScholar's override.
+1. **Frame with `$wonder-scholar`.** Convert the request into a Bounded Research Frame before the expensive search pass. The frame carries WonderScholar's Coverage Ledger from its preliminary research pass; decisive items still needed become required items in evidence lines. If the user supplied a research framework, use it as WonderScholar's override.
 2. **Freeze the frame.** Record the approved evidence-line IDs, query families, source hierarchy, budgets, exclusions, output contract, and stopping criteria. All searches must trace to one evidence line.
 3. **Run bounded searches.** Execute several precise queries per evidence line, inspect underlying sources, and record provenance as evidence is collected.
 4. **Return evidence packets.** Whether work is performed by Gus, the parent, or delegated agents, normalize each line into the Evidence Packet schema below.
@@ -59,12 +59,14 @@ Stay in Gus-led mode when the lines are tightly coupled, the source set is small
 Each evidence line returns:
 
 ```markdown
-## Evidence Packet: <line-id> — <title>
+## Evidence Packet: <line-id>: <title>
 - Frame version:
 - Assigned question:
 - Query log: <query, purpose, result>
 - Sources inspected: <source and provenance>
 - Supported findings: <claim, evidence, confidence>
+- Decisive items: <item-id: retrieved (source, value) or still needed (where it most likely lives)>
+- Packet check: <passed, or each failure found>
 - Contradictions or disconfirmation:
 - Shared-source dependencies:
 - Gaps and access limits:
@@ -74,9 +76,25 @@ Each evidence line returns:
 
 An evidence packet is a research handoff, not a miniature final essay. Preserve useful null results and uncertainty.
 
+## Output precedence
+
+Evidence packets are a required handoff. When the caller's instructions ask for a different output shape, deliver the requested output and the packets, as an appendix or in a separate file, and state the conflict in one line. A run that resolves the conflict by dropping the packets leaves its conclusions without their audit trail. Never omit a packet silently.
+
+## Packet check before synthesis
+
+Run these checks on every packet before synthesis. Correct-looking packets can still carry invalid reasoning, and the check finds it while it is cheap to fix.
+
+1. Presence: every assigned evidence line returned a packet. Record a missing packet as a gap in the report.
+2. References: every source a finding cites appears in that packet's Sources inspected, and every cited record ID, path, or URL exists.
+3. Numbers: recompute every number in a finding or worked example from the source value. Record a mismatch in the packet.
+4. Consistency: compare each line's conclusions with what the other packets established. Send a clash to Contradictions; do not resolve it silently.
+5. Coverage: every decisive item assigned to the line is retrieved or listed as still needed.
+
+Record each failure in the packet's Packet check field and fix it there before synthesis, or carry it into the report's limitations.
+
 ## Synthesis and stopping
 
-Synthesize an executive answer, method and scope, findings by evidence line, cross-source analysis, contradictions, confidence, limitations, open questions, and linked citations near supported claims.
+Synthesize an executive answer, method and scope, findings by evidence line, cross-source analysis, contradictions, coverage (decisive items retrieved, supplied, and still needed, from the Coverage Ledger), confidence, limitations, open questions, and linked citations near supported claims.
 
 Stop an evidence line when its declared budget or stopping criterion is reached and one of the following is true:
 
