@@ -29,7 +29,7 @@ Before searching, list the decisive items: each number, count, denominator, popu
 
 ### The pass
 
-1. Run a small scoping search, typically 3 to 8 queries, before setting the dimensional positioning. Its results shape the frame.
+1. Run a scoping search of at least 3 queries, typically 3 to 8, before setting the dimensional positioning. Its results shape the frame, and opening a page does not replace a query.
 2. Aim at least one query at each decisive item's likely home: the methods section, a supplementary table, the dataset, the registry entry, the official statistic, or the filing.
 3. Open each source the frame will rely on. A search-result snippet is not a retrieved source.
 4. When a decisive item is still missing after its planned queries, run one gap-closure query at its next most likely home before recording it as missing.
