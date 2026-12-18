@@ -26,12 +26,14 @@ Match structure to the problem:
 
 Use consistent placeholders for reusable prompts:
 
-- `${...}` for user-provided values.
-- `{...}` for named objects, methods, or components.
+- `${...}` for supplied values: the user or calling agent provides them.
+- `{...}` for named objects, methods, or components, and for generated parts, derived or improvised.
 - `[...]` for collections.
 - `(...)` for options or decisions.
 
 Define each placeholder once. Do not mix syntaxes without a reason.
+
+For a single value, the container follows from the slot's source ($hypershot-protocol, Rule E): supplied takes `${...}`; derived (the agent filling the frame writes it from named parts of the context) and improvised (the receiving model fills it under the rule the frame or its name states) take `{...}`. If a `${...}` slot is not supplied at fill time, ask its supplier; if no one can be asked, copy the value from a part of the context that states it, and name that part; if none states it, remove its line. Never invent it.
 
 ### Collections
 
@@ -52,21 +54,21 @@ Represent repeated data explicitly as lists, key-value objects, tables, or schem
 3. Separate stable instructions from task-specific variables.
 4. Add constraints only where a plausible failure mode requires them.
 5. Define the output contract and completion condition.
-6. Test against representative cases.
-7. Locate divergence, revise at that point, and repeat.
+6. Write the acceptance test before the first run. Run the prompt against it.
+7. Revise the prompt at the first divergence the test catches, then run it again. Stop when the output passes or after three rounds, and report what still diverges.
 
 ## Structural template
 
 ```xml
-<request type="${request_type}">
-  <context>${context}</context>
+<request type="{request_type_from_objective}">
+  <context>{context_from_named_sources}</context>
   <task>${objective}</task>
   <inputs>${inputs}</inputs>
-  <constraints>${constraints}</constraints>
+  <constraints>[Supplied_Constraints_Then_One_Per_Plausible_Failure_Mode]</constraints>
   <output_instructions>
     Format: ${format}
     Audience: ${audience}
-    Completion: ${completion_condition}
+    Completion: {Completion_Condition_Testable_From_The_Output}
   </output_instructions>
 </request>
 ```
