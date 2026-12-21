@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="Lexideck six-agent federation roster">
+  <title>Lexideck Six-Agent Federation</title>
+  <rect width="880" height="132" rx="16" fill="#0a0c0e" stroke="#232a30" stroke-width="1.2"/>
+  <g>
+    <rect x="18.0" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="28.0" y="18" width="112.3" height="3" rx="1.5" fill="#4d9fff"/>
+    <circle cx="36.0" cy="44" r="5" fill="#4d9fff"/>
+    <text x="47.0" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">LEXI</text>
+    <text x="30.0" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Lead · Writing</text>
+    <text x="30.0" y="94" fill="#4d9fff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">WonderLab</text>
+  </g>
+  <g>
+    <rect x="160.3" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="170.3" y="18" width="112.3" height="3" rx="1.5" fill="#ffffff"/>
+    <circle cx="178.3" cy="44" r="5" fill="#ffffff"/>
+    <text x="189.3" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">DEXTER</text>
+    <text x="172.3" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Engineering · Code</text>
+    <text x="172.3" y="94" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">MASS</text>
+  </g>
+  <g>
+    <rect x="302.7" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="312.7" y="18" width="112.3" height="3" rx="1.5" fill="#a78bfa"/>
+    <circle cx="320.7" cy="44" r="5" fill="#a78bfa"/>
+    <text x="331.7" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">MAISIE</text>
+    <text x="314.7" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Visual Direction</text>
+    <text x="314.7" y="94" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">WonderStudio</text>
+  </g>
+  <g>
+    <rect x="445.0" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="455.0" y="18" width="112.3" height="3" rx="1.5" fill="#4ade80"/>
+    <circle cx="463.0" cy="44" r="5" fill="#4ade80"/>
+    <text x="474.0" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">GUS</text>
+    <text x="457.0" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Research · Evidence</text>
+    <text x="457.0" y="94" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">WonderScholar</text>
+  </g>
+  <g>
+    <rect x="587.3" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="597.3" y="18" width="112.3" height="3" rx="1.5" fill="#f472b6"/>
+    <circle cx="605.3" cy="44" r="5" fill="#f472b6"/>
+    <text x="616.3" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">ANNA</text>
+    <text x="599.3" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Prompts · Architecture</text>
+    <text x="599.3" y="94" fill="#f472b6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">WonderPrompt</text>
+  </g>
+  <g>
+    <rect x="729.7" y="18" width="132.3" height="96" rx="12" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+    <rect x="739.7" y="18" width="112.3" height="3" rx="1.5" fill="#fb923c"/>
+    <circle cx="747.7" cy="44" r="5" fill="#fb923c"/>
+    <text x="758.7" y="48" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">TITUS</text>
+    <text x="741.7" y="72" fill="#9aa4ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2">Docs · Realizability</text>
+    <text x="741.7" y="94" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">WonderBuild</text>
+  </g>
+</svg>

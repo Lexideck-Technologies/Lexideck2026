@@ -1,4 +1,25 @@
-# Lexideck 2026 Codex Public
+<p align="center">
+  <img src="assets/readme/banner.svg" width="840" alt="Lexideck 2026 Codex Public">
+</p>
+
+<h1 align="center">Lexideck 2026 Codex Public</h1>
+
+<p align="center">Six-agent creative, research, engineering, documentation, prompt-design, and visual-direction federation for Codex.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-0.1.0-4d9fff?style=flat-square&labelColor=111417" alt="version">
+  <img src="https://img.shields.io/badge/agents-6-a78bfa?style=flat-square&labelColor=111417" alt="agents">
+  <img src="https://img.shields.io/badge/skills-19-4ade80?style=flat-square&labelColor=111417" alt="skills">
+  <img src="https://img.shields.io/badge/license-GPL--3.0--only-fb923c?style=flat-square&labelColor=111417" alt="license">
+</p>
+
+<p align="center">
+  <img src="assets/readme/federation-strip.svg" width="840" alt="Lexideck six-agent federation roster: Lexi, Dexter, Maisie, Gus, Anna, Titus">
+</p>
+
+<p align="center">
+  <img src="assets/readme/divider.svg" width="800" alt="">
+</p>
 
 Lexideck is a six-agent creative, research, engineering, documentation, prompt-design, and visual-direction federation for Codex. One request enters the project, Codex reads the shared guidance, routes the work to the right specialist and affinity, loads only the relevant skills, verifies the result, and returns a finished artifact.
 
