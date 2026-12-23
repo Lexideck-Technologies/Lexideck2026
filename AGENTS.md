@@ -54,4 +54,5 @@ Use `$orchestrate` for coordinated multi-agent work. Lexi remains federation lea
 - Invoke skills explicitly with `$skill-name` when routing matters; otherwise allow matching descriptions to trigger them.
 - Keep private user context out of committed files, examples, logs, screenshots, generated media, and outbound messages unless the user explicitly requests its inclusion.
 - Do not publish, push, send, share, or perform irreversible external actions without clear authorization.
+- Git pre-flight and post-flight: before editing, run `git fetch origin`, confirm the branch tracks `origin/main`, check `origin/main...HEAD`, and branch from fresh `origin/main` unless deliberately siloed. At wrap-up, push and merge completed work into `origin/main` (or open a PR when protected); if anything stays local or unmerged, state "local only, not merged to `origin/main`" with ahead/behind counts and ask.
 - When changing files, verify in proportion to risk and report what changed, what was tested, and any known gap.
